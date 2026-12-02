@@ -1,0 +1,20 @@
+*ng_script
+set hcopydevtype = svg
+
+alter v2 1.8
+dc v1 0 1.8 0.01
+let id = -i(v2)
+hardcopy results/nmos_transfer.svg id
+
+let gm = deriv(id)
+hardcopy results/nmos_gm.svg gm
+
+dc v2 0 1.8 0.01 v1 0.6 1.8 0.3
+let id = -i(v2)
+hardcopy results/nmos_output.svg id
+
+alter v1 1.2
+dc v2 0 1.8 0.01
+let id = -i(v2)
+let gds = deriv(id)
+hardcopy results/nmos_gds.svg gds

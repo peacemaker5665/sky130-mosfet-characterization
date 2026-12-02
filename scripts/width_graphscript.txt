@@ -1,0 +1,17 @@
+*ng_script
+set hcopydevtype = svg
+
+dc v1 0 1.8 0.01
+let id1 = -i(v2)
+let id2 = -i(v3)
+let id3 = -i(v4)
+let id4 = -i(v5)
+
+hardcopy results/width_comparison.svg id1 id2 id3 id4
+
+let gm1 = deriv(id1)
+let gm2 = deriv(id2)
+let gm3 = deriv(id3)
+let gm4 = deriv(id4)
+
+hardcopy results/width_gm.svg gm1 gm2 gm3 gm4

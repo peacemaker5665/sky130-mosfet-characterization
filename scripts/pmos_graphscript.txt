@@ -1,0 +1,12 @@
+*ng_script
+set hcopydevtype = svg
+
+dc v1 1.8 0 -0.01
+let isd = -i(v2)
+let vsg = 1.8-v(net1)
+
+hardcopy results/pmos_transfer.svg isd vs vsg
+
+let gmp = -deriv(isd)
+
+hardcopy results/pmos_gm.svg gmp vs vsg
